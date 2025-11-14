@@ -37,7 +37,6 @@ coverage/
 
 # Build artifacts
 dist/
-build/
 .parcel-cache/
 .turbo/
 .vercel/
