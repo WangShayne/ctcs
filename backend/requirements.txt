@@ -1,0 +1,6 @@
+fastapi>=0.110,<0.112
+uvicorn[standard]>=0.29,<0.31
+pydantic-settings>=2.2,<2.4
+raganything>=1.2.8,<2.0
+SQLAlchemy>=2.0,<2.1
+pymysql>=1.1,<1.2

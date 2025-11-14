@@ -1,0 +1,50 @@
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Python / FastAPI
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+/.mypy_cache/
+
+# Environment secrets
+.env
+*.env.local
+backend/.env
+backend/.env.local
+
+# Node / Frontend
+web/node_modules/
+web/.nitro/
+web/.nuxt/
+web/.cache/
+web/dist/
+
+# Logs & coverage
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+
+# Build artifacts
+dist/
+build/
+.parcel-cache/
+.turbo/
+.vercel/
+
+# OS / editor
+*.swp
+*.swo
+.idea/
+# Storage artifacts
+backend/storage/
